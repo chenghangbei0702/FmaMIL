@@ -8,22 +8,17 @@ This repository contains the official implementation of the paper:
 
 **Authors:** Hangbei Cheng, Xiaorong Dong, Jia Shen, Guangze Shi, Xueyu Liu, Jianan Zhang, Xuetao Ma, Mingqiang Wei, Liansheng Wang, Junxin Chen, Yongfei Wu 
 
-our work is submitted by [[Pattern Recognition](https://www.sciencedirect.com/journal/pattern-recognition)].
-
-我们坚信透明的研究是医学影像 AI 进步的阶梯。本项目的公开不仅是为了验证 FMaMIL 的 SOTA 性能，更是为了向社区提供一个高效处理长序列病理图像的通用时频建模工具。
+our work is accepted by [[Pattern Recognition](https://www.sciencedirect.com/science/article/pii/S0031320326004085?via%3Dihub)].
 
 
 
 ### 📋 Code & Model Availability / 代码与模型公开计划
 
-目前本项目的相关研究论文正在评审中。 本着学术开放与可复现的原则，**一旦论文被录用**，我们将全面公开以下内容：
+目前本项目的相关研究论文代码正在整理中。 我们将逐步公开以下内容：
 
-- **完整源代码**：包括本框架核心的基于 Mamba 的 MIL 编码器、**可学习频域编码 （LFDE）** 模块 、双向空间扫描策略 以及 **Cam-Seg** 二阶段分割与细化模型。 
-- **预训练权重**：我们将公开在 **CAMELYON16** 公开数据集上训练得到的完整模型权重 ，以便同行进行一键复现。 
-- **预处理脚本**：提供针对高分辨率全切片图像 （WSIs） 的标准化处理脚本 ，包括自动切片 （Patching）、数据增强以及归一化工具。 
-- **评估工具包**：包含计算 Dice、mIoU、Accuracy 和 AUC 等核心指标的评估代码，确保测试结果与论文报告数据完全对齐。 
+ **完整源代码**、 **预训练权重** 、**预处理脚本**、 **评估工具包**
 
-我们诚挚地邀请同行在论文正式发表后下载使用并提出宝贵建议。
+如果您有任何需求或者急需代码，欢迎邮件联系我们，欢迎提出宝贵建议。
 
 
 
@@ -116,19 +111,18 @@ This work was supported by the **National Natural Science Foundation of China** 
 如果您觉得该工作有帮助，请引用：
 
 ```bibtex
-@article{FMaMIL2026,
-  title={FMaMIL: Frequency-Driven Mamba Multi-Instance Learning for Weakly Supervised Lesion Segmentation in Whole Slide Images},
-  author={Hangbei Cheng, Xiaorong Dong, Jia Shen, Guangze Shi, Xueyu Liu, Jianan Zhang, Xuetao Ma, Mingqiang Wei, Liansheng Wang, Junxin Chen, Yongfei Wu},
-  journal={arXiv preprint},
-  year={2026}
+@article{CHENG2026113442,
+title = {FMaMIL: Synergistic spatial-frequency Mamba multi-instance learning for weakly supervised pathology lesion segmentation},
+journal = {Pattern Recognition},
+volume = {178},
+pages = {113442},
+year = {2026},
+issn = {0031-3203},
+doi = {https://doi.org/10.1016/j.patcog.2026.113442},
+url = {https://www.sciencedirect.com/science/article/pii/S0031320326004085},
+author = {Hangbei Cheng and Xiaorong Dong and Jia Shen and Guangze Shi and Xueyu Liu and Jianan Zhang and Xuetao Ma and Mingqiang Wei and Liansheng Wang and Junxin Chen and Yongfei Wu},
 }
 ```
-
----
-
-## License / 许可
-
-本项目基于 [License Name] 许可协议发布。详细信息请参阅 `LICENSE` 文件。
 
 ---
 
